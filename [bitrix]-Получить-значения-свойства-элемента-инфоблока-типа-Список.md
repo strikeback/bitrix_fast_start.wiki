@@ -3,7 +3,6 @@
 1. ID инфоблока
 2. Символьный код свойства элемента инфоблока 
 
-`
 function getProperties($iblockId, $propertyCode) {
   CModule::IncludeModule("iblock");
   $property_enums = CIBlockPropertyEnum::GetList(
@@ -17,4 +16,3 @@ function getProperties($iblockId, $propertyCode) {
   }
   return $arResult;
 }
-`
