@@ -2,10 +2,14 @@
 
 Вместо:
 
-`$url_id = toLower($enum["XML_ID"]);`
+```php
+$url_id = toLower($enum["XML_ID"]);
+```
 
 Заменить на данный участок кода:
 
-`$url_id = CUtil::translit(toLower($enum["VALUE"]), "ru");`
+```php
+$url_id = CUtil::translit(toLower($enum["VALUE"]), "ru");
+```
 
 Тогда вместо XML_ID в URL будет попадать транслителированное значение свойства
