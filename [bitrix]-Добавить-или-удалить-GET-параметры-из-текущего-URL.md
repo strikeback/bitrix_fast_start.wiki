@@ -1,6 +1,8 @@
 Метод GetCurPageParam объекта $APPLICATION
 
-`<?= $APPLICATION->GetCurPageParam("rooms=1", array("rooms")); ?>`
+```php
+<?= $APPLICATION->GetCurPageParam("rooms=1", array("rooms")); ?>
+```
 
 Второй параметр удаляет из УРЛ текущей страницы  GET-параметр rooms.
 
