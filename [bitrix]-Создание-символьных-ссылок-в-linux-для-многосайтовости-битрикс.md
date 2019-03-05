@@ -1,4 +1,6 @@
+```bash
 ln -s ../../landings/public_html/local & ln -s ../../landings/public_html/bitrix  & ln -s ../../landings/public_html/upload
+```
 
 При условии:
 Все сайты, в том числе ядро лежат на одном уровни вложенности например:
