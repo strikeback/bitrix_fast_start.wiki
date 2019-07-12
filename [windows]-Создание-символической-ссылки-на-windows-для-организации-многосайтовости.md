@@ -3,7 +3,7 @@
 Пишем команду
 
 ```php
-CMD>mklink /D "E:\OpenServer\OpenServer\domains\domain2\bitrix" "E:\OpenServer\OpenServer\domains\domain2\bitrix"
+CMD>mklink /D "E:\OpenServer\OpenServer\domains\domain2\bitrix" "E:\OpenServer\OpenServer\domains\domain1\bitrix"
 ```
 
 Где
