@@ -3,14 +3,14 @@
 При включенном модуле Apache (без Nginx) в OpenServer необходимо сделать следующее, открыть в настройках OpenServer текущий конфиг apache
 далее найти следующий код:
 
-<LocationMatch "/\.(?!well-known)">
-    Require             all denied
-</LocationMatch>
+`<LocationMatch "/\.(?!well-known)">`
+    `Require             all denied`
+`</LocationMatch>`
 
 В этой секции блокируется доступ ко всем директориям на сайте с именем, начинающимся с точки (например .default) исключая директорию ".well-known".
 
 Открыть доступ к директориям .default можно исправив правило следующим образом:
 
-<LocationMatch "/\.(?!well-known|default)">
-    Require             all denied
-</LocationMatch>
+`<LocationMatch "/\.(?!well-known|default)">`
+    `Require             all denied`
+`</LocationMatch>`
